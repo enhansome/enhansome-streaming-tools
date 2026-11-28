@@ -15,12 +15,12 @@ Visually attractive eye candy and useful tools that you can show off on your str
 
 # OBS Plugins
 
-* `obs-multi-rtmp` <https://github.com/sorayuki/obs-multi-rtmp> ⭐ 5,185 | 🐛 220 | 🌐 C++ | 📅 2026-11-18 (Alternative is to use [
+* `obs-multi-rtmp` <https://github.com/sorayuki/obs-multi-rtmp> ⭐ 5,187 | 🐛 220 | 🌐 C++ | 📅 2026-11-18 (Alternative is to use [
   ](#ReStream) )
-* OBS Background removal <https://github.com/royshil/obs-backgroundremoval#introduction> ⭐ 4,724 | 🐛 13 | 🌐 C++ | 📅 2026-11-26
-* `obs-input-overlay` <https://github.com/univrsal/input-overlay> ⭐ 4,319 | 🐛 19 | 🌐 C++ | 📅 2026-11-10
+* OBS Background removal <https://github.com/royshil/obs-backgroundremoval#introduction> ⭐ 4,724 | 🐛 13 | 🌐 C++ | 📅 2026-11-28
+* `obs-input-overlay` <https://github.com/univrsal/input-overlay> ⭐ 4,321 | 🐛 19 | 🌐 C++ | 📅 2026-11-10
 * `closed-captioning-obs-plugin` <https://github.com/ratwithacompiler/OBS-captions-plugin#closed-captioning-obs-plugin> ⭐ 1,358 | 🐛 89 | 🌐 C++ | 📅 2026-10-09
-* OBS Move Transitions <https://github.com/exeldro/obs-move-transition> ⭐ 949 | 🐛 123 | 🌐 C | 📅 2026-11-14
+* OBS Move Transitions <https://github.com/exeldro/obs-move-transition> ⭐ 950 | 🐛 123 | 🌐 C | 📅 2026-11-14
 * `obs-plugin-spectralizer` <https://github.com/univrsal/spectralizer> ⚠️ Archived
 * `obs-linuxbrowser` <https://github.com/bazukas/obs-linuxbrowser> ⚠️ Archived
 * Meta G Link Direct <https://github.com/RandyNorthrup/meta-g-link-direct> ⭐ 10 | 🐛 3 | 🌐 C++ | 📅 2026-11-17 — Open-source Windows beta plugin that adds Ray-Ban Meta (Gen 2) glasses as a live first-person camera source in OBS Studio, over a Wi-Fi network the glasses host (no phone app).
@@ -125,6 +125,10 @@ The clip overlay and the wheel work for any Twitch channel. The timer, chat over
 
 [send21 Stream Tips](https://github.com/send21io/send21-stream-tips) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-20 is a free, open-source (MIT) tip-alert overlay for OBS, built on send21: crypto pay links and API for people and AI agents. Viewers tip from their phone, and the Browser Source plays the alert once, only after the payment is confirmed; self-hosted, with a goal bar, moderation queue and test alerts, and tips go straight to the streamer's own wallet.
 
+## Crypto Jar
+
+[Crypto Jar](https://github.com/kraiwen23/crypto-jar) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-28 is a free, open-source (MIT) crypto donation page and OBS goal widget with no account and no custody. Enter a title, a goal and your USDT (TRC20 / TON), TON or Bitcoin addresses to get a shareable jar page (progress bar, QR codes, latest donations) and a Browser Source goal bar (600×160) that shows an alert on each new donation. Totals are read from public block explorers, all jar data lives in the URL, and donations go wallet-to-wallet with no platform fee. [Web app](https://kripto-banka.pages.dev/en/) in English, Ukrainian and Russian.
+
 ## CrossChat
 
 [CrossChat](https://github.com/RandyNorthrup/crosschat-obs) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2026-11-12 is a free, open source (MIT) companion for OBS Studio when you stream to several platforms at once. It reads Twitch, YouTube, Kick, X, TikTok, Facebook, Instagram and Rumble chat into one window, lets you answer everyone with one message (or one person on their own platform), and moderates Twitch, YouTube, Kick and Rumble (and deletes Facebook comments).
@@ -160,6 +164,22 @@ It is paid, with a 7-day free trial and no card needed. Its free tools, like the
 Choose from 25 themes and personalize matching Starting Soon, Be Right Back, Stream Ending screens and webcam frames with your channel name.
 Three themes are completely free, with no registration or watermarks. Each theme includes three color variants and four resolution tiers. Optional premium themes are available as one-time purchases.
 
+## DankMachine Stream Tools
+
+[DankMachine](https://dankmachine.com) is a free meme soundboard with three OBS Browser Sources built on it: a [countdown timer](https://dankmachine.com/timer/) that ends with a meme sound (vine boom, airhorn, bruh or any other) and has a transparent background, a [Be Right Back and Starting Soon screen](https://dankmachine.com/brb/) with a dancing pixel frog, your own text and a random meme sound every few seconds, and a [Sound Room overlay](https://dankmachine.com/obs/) that pops up and plays every sound your viewers press in a live room. Free, no account, no watermark.
+
+## CommunityGames
+
+[CommunityGames](https://www.communitygames.io) runs games a stream's chat plays together: a 3D marble race, a duck race, Plinko, Bingo, a name wheel, Tug of War and trivia brackets. Viewers join by typing one word in Twitch, Kick or YouTube chat, and one lobby takes all three at once, up to 500 players a round. You start a round from a web dashboard and it plays in one OBS Browser Source, with your own logo and colours and no watermark. Every winner card carries a round code and a verify ID that anyone can check on the site after the stream, so it also works for giveaways. Paid, $9 a month, closed source.
+
+## Modly
+
+[Modly](https://modly.tv/overlays) lets a Twitch or Kick streamer and their moderators edit the same overlay live from their browsers. The streamer adds one Browser Source in OBS and [invites a mod](https://modly.tv/tutorials/let-mods-edit-overlay).
+
+A mod can [prepare a meme or video just outside the frame](https://modly.tv/tutorials/preload-zone). OBS loads it in the background, so the mod can drag it on screen when the joke lands. During a game, a mod can draw an arrow to point out a play or type `!death` in Twitch or Kick chat to update an on-screen death counter.
+
+The streamer chooses what each teammate can edit. The free plan includes one overlay and one moderator.
+
 # Fiver Twitch Store
 
 Anything you need for a few dollars
@@ -184,21 +204,21 @@ Built with AI assistance (Claude Code).
 
 ## Vidora
 
-[Vidora](https://getvidora.com) is a Chrome extension that saves the video playing in a tab as one file with picture and sound, including HLS (.m3u8) and DASH streams, and records live HLS streams until you press Stop. Streamers can use it to keep a copy of a public Twitch VOD or clip before it is deleted (subscriber-only VODs are not supported). Free during launch, closed source; bug reports and site requests go to the [community repo](https://github.com/romainGouraud/vidora) ⭐ 0 | 🐛 1 | 📅 2026-11-11.
+[Vidora](https://getvidora.com) is a Chrome extension that saves the video playing in a tab as one file with picture and sound, including HLS (.m3u8) and DASH streams, and records live HLS streams until you press Stop. Streamers can use it to keep a copy of a public Twitch VOD or clip before it is deleted (subscriber-only VODs are not supported). Free during launch, closed source; bug reports and site requests go to the [community repo](https://github.com/romainGouraud/vidora) ⭐ 0 | 🐛 1 | 📅 2026-11-28.
 
 ## ClipKeeper
 
-[ClipKeeper](https://github.com/Alukkart/ClipKeeper) ⭐ 7 | 🐛 2 | 🌐 C# | 📅 2026-10-31 is a free, open source (MIT) tray companion for OBS on Windows 10/11 for people who clip with the replay buffer. It watches OBS through obs-websocket and fixes what silently breaks a recording — a source losing its audio device after a driver update, a crashed replay buffer, audio that never reaches OBS, a black capture — and checks every saved clip. It also sorts clips into a library by game, with a trim editor and one-click export for Discord.
+[ClipKeeper](https://github.com/Alukkart/ClipKeeper) ⭐ 7 | 🐛 2 | 🌐 C# | 📅 2026-11-28 is a free, open source (MIT) tray companion for OBS on Windows 10/11 for people who clip with the replay buffer. It watches OBS through obs-websocket and fixes what silently breaks a recording — a source losing its audio device after a driver update, a crashed replay buffer, audio that never reaches OBS, a black capture — and checks every saved clip. It also sorts clips into a library by game, with a trim editor and one-click export for Discord.
 Built with AI assistance (Claude Code).
 
 ## Onion Board
 
 [Onion Board](https://onionalien.com/onionboard/) is a free soundboard for Windows 10/11. Sounds go straight through the mic you already use, with no virtual cable, so people in Discord or in a game's voice chat hear them, and the hotkeys work while you're in a fullscreen game. It also has an on-screen overlay, a live voice changer, text-to-speech, a separate output for OBS so the stream hears the sounds too, and screen triggers that play a sound when something appears on screen, like a "YOU DIED" banner.
-The [source is on GitHub](https://github.com/Onion-Alien/onion-board) ⭐ 34 | 🐛 7 | 🌐 Python | 📅 2026-11-27 under the GPL-3.0 license (open source). Built with AI assistance (Claude Code).
+The [source is on GitHub](https://github.com/Onion-Alien/onion-board) ⭐ 35 | 🐛 8 | 🌐 Python | 📅 2026-11-28 under the GPL-3.0 license (open source). Built with AI assistance (Claude Code).
 
 ## BubbleFacts
 
-[BubbleFacts](https://bubblefacts.frolic.org) is a free, [open source](https://github.com/frolicchris/bubblefacts) ⭐ 2 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-25 desktop app for musicians and DJs who stream.
+[BubbleFacts](https://bubblefacts.frolic.org) is a free, [open source](https://github.com/frolicchris/bubblefacts) ⭐ 2 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-28 desktop app for musicians and DJs who stream.
 It follows the song you're playing through StreamerSongList, StreamElements, Nightbot's desktop app, Streamling, or any app that writes a now playing file, and pops up short fact bubbles about it in OBS, written on your own computer from Wikipedia, Wikidata and MusicBrainz, plus any facts you add yourself.
 For Mac, Windows and Linux. Built with AI assistance (Claude Code).
 
@@ -214,7 +234,7 @@ For Mac, Windows and Linux. Built with AI assistance (Claude Code).
 
 ![](betterttv.png)
 
-[BetterTTV](https://betterttv.com/emotes/top) is an [open source web browser extension](https://github.com/night/BetterTTV) ⭐ 1,300 | 🐛 1 | 🌐 JavaScript | 📅 2026-11-27
+[BetterTTV](https://betterttv.com/emotes/top) is an [open source web browser extension](https://github.com/night/BetterTTV) ⭐ 1,300 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-28
 that adds extra features to Twitch stream chats like animated emotes and more, is very popular on streams,
 if you dont understand why a lot of people on your chat types `monkaS` is probably that you need this browser extension,
 you can also add you own customized animated emotes for your chat, also supports not-animated emotes, its free $0 cost.
@@ -231,11 +251,11 @@ you can also add you own customized animated emotes for your chat, also supports
 
 ## Clips Kitty
 
-[Clips Kitty](https://colingpt9.github.io/clips-studio/) is a free, [open source](https://github.com/ColinGPT9/clips-studio) ⭐ 731 | 🐛 111 | 🌐 Python | 📅 2026-11-27 Windows app that turns a Twitch, YouTube or Kick VOD into ready-to-post vertical clips without uploading the footage anywhere. Paste a link and it transcribes the stream on your own machine, picks the moments worth cutting, crops them to 9:16 with whoever is speaking kept centred, and burns in word-synced captions you can edit before exporting. The AI runs on your own GPU rather than a cloud service, so there is no per-clip charge, no subscription and no watermark.
+[Clips Kitty](https://colingpt9.github.io/clips-studio/) is a free, [open source](https://github.com/ColinGPT9/clips-studio) Windows app that turns a Twitch, YouTube or Kick VOD into ready-to-post vertical clips without uploading the footage anywhere. Paste a link and it transcribes the stream on your own machine, picks the moments worth cutting, crops them to 9:16 with whoever is speaking kept centred, and burns in word-synced captions you can edit before exporting. The AI runs on your own GPU rather than a cloud service, so there is no per-clip charge, no subscription and no watermark.
 
 ## Deckboy
 
-[Deckboy](https://utopian-academy.github.io/Deckboy/) is a free, [open source](https://github.com/Utopian-Academy/Deckboy) ⭐ 69 | 🐛 0 | 🌐 C++ | 📅 2026-11-27 cue deck for Windows, macOS and Linux: a list of clips, stills, slides, web pages and live sources that you take to air one at a time with fades, loops and a last frame that holds instead of showing your desktop. It streams to RTMP or SRT and records at the same time, can take a window on your machine as a cue (a game, a chat, a timer) at its own resolution, and runs from a Stream Deck, Bitfocus Companion, OSC or MIDI. No account, no subscription, no watermark.
+[Deckboy](https://utopian-academy.github.io/Deckboy/) is a free, [open source](https://github.com/Utopian-Academy/Deckboy) ⭐ 69 | 🐛 0 | 🌐 C++ | 📅 2026-11-28 cue deck for Windows, macOS and Linux: a list of clips, stills, slides, web pages and live sources that you take to air one at a time with fades, loops and a last frame that holds instead of showing your desktop. It streams to RTMP or SRT and records at the same time, can take a window on your machine as a cue (a game, a chat, a timer) at its own resolution, and runs from a Stream Deck, Bitfocus Companion, OSC or MIDI. No account, no subscription, no watermark.
 
 [![](https://utopian-academy.github.io/Deckboy/images/hero.png)](https://utopian-academy.github.io/Deckboy/)
 
@@ -304,17 +324,17 @@ If you dont have Designs for *"Will be back soon"* kind of screens, just leaving
 
 ## Flameshot
 
-[Flameshot](https://github.com/lupoDharkael/flameshot) ⭐ 31,750 | 🐛 755 | 🌐 C++ | 📅 2026-11-23 is an open source crossplatform Qt5 Screenshot app with tools and nice UI, it has a TryIcon and a window widget,
+[Flameshot](https://github.com/lupoDharkael/flameshot) ⭐ 31,754 | 🐛 760 | 🌐 C++ | 📅 2026-11-23 is an open source crossplatform Qt5 Screenshot app with tools and nice UI, it has a TryIcon and a window widget,
 very nice if you need to take screenshots for your stream.
 
-[![](https://raw.githubusercontent.com/lupoDharkael/flameshot/master/img/preview/animatedUsage.gif)](https://github.com/lupoDharkael/flameshot#--------------------------------flameshot---- "Cool screenshots") ⭐ 31,750 | 🐛 755 | 🌐 C++ | 📅 2026-11-23
+[![](https://raw.githubusercontent.com/lupoDharkael/flameshot/master/img/preview/animatedUsage.gif)](https://github.com/lupoDharkael/flameshot#--------------------------------flameshot---- "Cool screenshots") ⭐ 31,754 | 🐛 760 | 🌐 C++ | 📅 2026-11-23
 
 ## Cool Retro Term
 
-[Cool Retro Term](https://github.com/Swordfish90/cool-retro-term#cool-retro-term) ⭐ 26,599 | 🐛 578 | 🌐 QML | 📅 2026-05-31 is a is an open source crossplatform Qt5/QML Terminal app,
+[Cool Retro Term](https://github.com/Swordfish90/cool-retro-term#cool-retro-term) ⭐ 26,601 | 🐛 578 | 🌐 QML | 📅 2026-05-31 is a is an open source crossplatform Qt5/QML Terminal app,
 with configurable effects, you can disable any or all effects too, copy\&paste works, for the rest is a normal terminal app but looks fancy.
 
-[![](https://user-images.githubusercontent.com/121322/32070717-16708784-ba42-11e7-8572-a8fcc10d7f7d.gif) ![](https://user-images.githubusercontent.com/121322/32070716-16567e5c-ba42-11e7-9e64-ba96dfe9b64d.gif)](https://github.com/Swordfish90/cool-retro-term#cool-retro-term) ⭐ 26,599 | 🐛 578 | 🌐 QML | 📅 2026-05-31
+[![](https://user-images.githubusercontent.com/121322/32070717-16708784-ba42-11e7-8572-a8fcc10d7f7d.gif) ![](https://user-images.githubusercontent.com/121322/32070716-16567e5c-ba42-11e7-9e64-ba96dfe9b64d.gif)](https://github.com/Swordfish90/cool-retro-term#cool-retro-term) ⭐ 26,601 | 🐛 578 | 🌐 QML | 📅 2026-05-31
 
 ## SWCursor
 
@@ -423,6 +443,10 @@ Free, no watermark, no sign-up; images are processed in your browser and never u
 
 [TinyTools Background Blur](https://tomaserben.com/free-tools/background-blur) is a free, fully client-side tool that blurs the backdrop of a photo while keeping the subject sharp, for softer thumbnails, panels, and channel art. Nothing is uploaded — everything runs in your browser with no sign-up. (Disclosure: I built this tool.) It pairs with TinyTools Background Remover above: cut the subject out there first when the backdrop is beyond saving.
 
+## TinyTools ASCII Art Converter
+
+[TinyTools ASCII Art Converter](https://tomaserben.com/free-tools/image-to-ascii-art) is a free, fully client-side tool that turns any image (JPG, PNG, GIF, WebP) into text art with an adjustable width slider, for Twitch chat art, panels, and channel descriptions. Nothing is uploaded — everything runs in your browser with no sign-up. (Disclosure: I built this tool.)
+
 ## RunCue
 
 [RunCue](https://runcue.fly.dev/launch?utm_source=awesome_streaming_tools\&utm_medium=resource_list\&utm_campaign=runcue_launch) is a browser timer and cue board for webinars and remote productions.
@@ -502,7 +526,7 @@ You can use [MultiTwitch](http://www.multitwitch.tv) to watch any number of [Twi
 Simply put the streams you want in the url.
 [MultiTwitch](http://www.multitwitch.tv) will optimize the layout of streams to give you the maximum size on each of the streams,
 while maintaining aspect ratio.
-Source <https://github.com/bhamrick/multitwitch> ⭐ 629 | 🐛 33 | 🌐 JavaScript | 📅 2022-02-05
+Source <https://github.com/bhamrick/multitwitch> ⭐ 628 | 🐛 33 | 🌐 JavaScript | 📅 2022-02-05
 
 ## WatchAllNow
 
@@ -1641,4 +1665,4 @@ $juancarlospaco
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-27._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
