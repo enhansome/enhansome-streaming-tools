@@ -19,7 +19,7 @@
             "open_issues": 220,
             "owner": "sorayuki",
             "repo": "obs-multi-rtmp",
-            "stars": 5187,
+            "stars": 5189,
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:04.215Z"
@@ -36,11 +36,11 @@
             "id": 358081783,
             "language": "C++",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-28T18:39:09Z",
+            "last_commit": "2026-11-29T11:15:38Z",
             "open_issues": 13,
             "owner": "royshil",
             "repo": "obs-backgroundremoval",
-            "stars": 4724,
+            "stars": 4725,
             "topics": [
               "background-segmentation",
               "computer-vision",
@@ -78,7 +78,7 @@
             "open_issues": 19,
             "owner": "univrsal",
             "repo": "input-overlay",
-            "stars": 4321,
+            "stars": 4322,
             "topics": [
               "input",
               "keyboard",
@@ -105,7 +105,7 @@
             "open_issues": 89,
             "owner": "ratwithacompiler",
             "repo": "OBS-captions-plugin",
-            "stars": 1358,
+            "stars": 1357,
             "topics": []
           },
           "first_seen": "2026-08-28T23:43:04.215Z"
@@ -147,7 +147,7 @@
             "open_issues": 12,
             "owner": "univrsal",
             "repo": "spectralizer",
-            "stars": 617,
+            "stars": 616,
             "topics": [
               "audio",
               "obs-studio",
@@ -194,7 +194,7 @@
             "open_issues": 3,
             "owner": "RandyNorthrup",
             "repo": "meta-g-link-direct",
-            "stars": 10,
+            "stars": 11,
             "topics": [
               "bluetooth",
               "cpp20",
@@ -756,10 +756,10 @@
                 "language": "C++",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-23T12:11:03Z",
-                "open_issues": 760,
+                "open_issues": 761,
                 "owner": "flameshot-org",
                 "repo": "flameshot",
-                "stars": 31754,
+                "stars": 31760,
                 "topics": [
                   "capture",
                   "cross-platform",
@@ -794,10 +794,10 @@
                 "language": "QML",
                 "license": null,
                 "last_commit": "2026-05-31T10:12:54Z",
-                "open_issues": 578,
+                "open_issues": 579,
                 "owner": "Swordfish90",
                 "repo": "cool-retro-term",
-                "stars": 26601,
+                "stars": 26602,
                 "topics": [
                   "linux",
                   "macos",
@@ -983,7 +983,7 @@
                 "open_issues": 33,
                 "owner": "bhamrick",
                 "repo": "multitwitch",
-                "stars": 628,
+                "stars": 629,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:43:04.215Z"
@@ -1046,7 +1046,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:54:03.906Z",
+    "last_updated": "2026-11-29T21:56:30.295Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Streaming Tools",
@@ -1054,7 +1054,7 @@
       "id": 221719179,
       "language": null,
       "license": "MIT",
-      "last_commit": "2026-11-28T11:58:21Z",
+      "last_commit": "2026-11-29T20:05:58Z",
       "open_issues": 0,
       "owner": "juancarlospaco",
       "repo": "awesome-streaming-tools",
@@ -1077,7 +1077,7 @@
         "twitch-extensions"
       ]
     },
-    "original_repository_sha": "54ce99e1686eaeb5265357557575066aaba78e84",
+    "original_repository_sha": "a366f4973622cb577b6d8b4a44758bc175890d3c",
     "enhanced_repository": "enhansome/enhansome-streaming-tools",
     "enhanced_repository_description": null,
     "title": "Awesome Streaming Tools with stars"
