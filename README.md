@@ -15,18 +15,18 @@ Visually attractive eye candy and useful tools that you can show off on your str
 
 # OBS Plugins
 
-* `obs-multi-rtmp` <https://github.com/sorayuki/obs-multi-rtmp> ⭐ 5,189 | 🐛 220 | 🌐 C++ | 📅 2026-11-18 (Alternative is to use [
+* `obs-multi-rtmp` <https://github.com/sorayuki/obs-multi-rtmp> ⭐ 5,192 | 🐛 220 | 🌐 C++ | 📅 2026-11-18 (Alternative is to use [
   ](#ReStream) )
-* OBS Background removal <https://github.com/royshil/obs-backgroundremoval#introduction> ⭐ 4,725 | 🐛 13 | 🌐 C++ | 📅 2026-11-29
+* OBS Background removal <https://github.com/royshil/obs-backgroundremoval#introduction> ⭐ 4,727 | 🐛 11 | 🌐 C++ | 📅 2026-11-30
 * `obs-input-overlay` <https://github.com/univrsal/input-overlay> ⭐ 4,322 | 🐛 19 | 🌐 C++ | 📅 2026-11-10
 * `closed-captioning-obs-plugin` <https://github.com/ratwithacompiler/OBS-captions-plugin#closed-captioning-obs-plugin> ⭐ 1,357 | 🐛 89 | 🌐 C++ | 📅 2026-10-09
-* OBS Move Transitions <https://github.com/exeldro/obs-move-transition> ⭐ 950 | 🐛 123 | 🌐 C | 📅 2026-11-14
+* OBS Move Transitions <https://github.com/exeldro/obs-move-transition> ⭐ 951 | 🐛 123 | 🌐 C | 📅 2026-11-14
 * `obs-plugin-spectralizer` <https://github.com/univrsal/spectralizer> ⚠️ Archived
 * `obs-linuxbrowser` <https://github.com/bazukas/obs-linuxbrowser> ⚠️ Archived
-* Meta G Link Direct <https://github.com/RandyNorthrup/meta-g-link-direct> ⭐ 11 | 🐛 3 | 🌐 C++ | 📅 2026-11-17 — Open-source Windows beta plugin that adds Ray-Ban Meta (Gen 2) glasses as a live first-person camera source in OBS Studio, over a Wi-Fi network the glasses host (no phone app).
+* Meta G Link Direct <https://github.com/RandyNorthrup/meta-g-link-direct> ⭐ 12 | 🐛 3 | 🌐 C++ | 📅 2026-11-17 — Open-source Windows beta plugin that adds Ray-Ban Meta (Gen 2) glasses as a live first-person camera source in OBS Studio, over a Wi-Fi network the glasses host (no phone app).
 * OBS IRL Control <https://github.com/gleem-gg/obs-irl-control> ⭐ 3 | 🐛 0 | 🌐 C++ | 📅 2026-10-05 — Open-source (GPL-2.0) Linux plugin that switches to your offline scene when an IRL stream drops or its RTT gets too high, and back when it recovers. Runs inside OBS, no obs-websocket or Node.js needed.
 * Loudness Balance Monitor <https://github.com/AllegroMoltoV/obs-loudness-balance-monitor> ⭐ 3 | 🐛 0 | 🌐 C++ | 📅 2026-11-14 — Open-source (GPL-2.0) OBS Studio dock that rates voice-to-BGM loudness balance, mix level, and clipping risk as green, yellow, or red, and can record the final mix for playback. Windows release; macOS and Linux build from source.
-* StreamoScope <https://github.com/tjnk24/streamoscope> ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-25 — Open-source (MIT) OBS Studio dock that shows live stats for every running stream output side by side, whether OBS itself, obs-multi-rtmp or another plugin started it: bitrate with a two-minute graph, dropped frames, network congestion, uptime and status, plus FPS, encoder and render lag and, on Windows, GPU load. Windows installer with background updates signed with minisign.
+* StreamoScope <https://github.com/tjnk24/streamoscope> ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-30 — Open-source (MIT) OBS Studio dock that shows live stats for every running stream output side by side, whether OBS itself, obs-multi-rtmp or another plugin started it: bitrate with a two-minute graph, dropped frames, network congestion, uptime and status, plus FPS, encoder and render lag and, on Windows, GPU load. Windows installer with background updates signed with minisign.
 * Kori <https://github.com/askq-git/kori> ⭐ 2 | 🐛 0 | 🌐 C++ | 📅 2026-11-23 — Open-source Windows beta plugin for smooth, focus-point and whole-scene zoom animations in OBS Studio.
 * AI Assistant for OBS Studio <https://github.com/AllegroMoltoV/ai-assistant-for-obs> ⭐ 0 | 🐛 0 | 🌐 C++ | 📅 2026-11-19 — Open-source (GPL-2.0) OBS Studio dock where an AI assistant reads OBS state, scenes, and logs to troubleshoot stream problems, and applies OBS setting changes only after you approve them. Uses your own OpenAI API key. Windows only.
 
@@ -67,7 +67,7 @@ like Donations, Bits, Cheers, etc and also important events like Raids with lots
 
 [All-Chat](https://allch.at) is an open-source multi-platform chat overlay that merges Twitch, YouTube, Kick, TikTok, and Discord into a single OBS browser source via a URL.
 
-It renders 7TV, BTTV, and FFZ emotes natively and syncs moderation deletions across platforms so removed messages disappear from the overlay too. Available as a hosted service or self-hostable via Docker (AGPL 3.0, source at <https://github.com/caesarakalaeii/all-chat> ⭐ 23 | 🐛 12 | 🌐 Go | 📅 2026-11-29).
+It renders 7TV, BTTV, and FFZ emotes natively and syncs moderation deletions across platforms so removed messages disappear from the overlay too. Available as a hosted service or self-hostable via Docker (AGPL 3.0, source at <https://github.com/caesarakalaeii/all-chat> ⭐ 23 | 🐛 35 | 🌐 Go | 📅 2026-11-30).
 
 ## CodingFreaks Overlays
 
@@ -130,9 +130,14 @@ The clip overlay and the wheel work for any Twitch channel. The timer, chat over
 
 [Crypto Jar](https://github.com/kraiwen23/crypto-jar) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2026-11-28 is a free, open-source (MIT) crypto donation page and OBS goal widget with no account and no custody. Enter a title, a goal and your USDT (TRC20 / TON), TON or Bitcoin addresses to get a shareable jar page (progress bar, QR codes, latest donations) and a Browser Source goal bar (600×160) that shows an alert on each new donation. Totals are read from public block explorers, all jar data lives in the URL, and donations go wallet-to-wallet with no platform fee. [Web app](https://kripto-banka.pages.dev/en/) in English, Ukrainian and Russian.
 
+## Oxygen Donuts
+
+[Oxygen Donuts](https://oxygendonuts.com/en) is a hosted donation page with a full set of OBS Browser Sources for Twitch, Kick and YouTube streamers: alerts, text-to-speech, meme donations and a donation goal, plus a `!donate` chat bot for Twitch and Kick, with nothing to host yourself. Viewers pay in crypto: USDT, USDC, BNB or ETH on BNB Chain and Base, USDT on TRON, or USDT and TON through @CryptoBot in Telegram. They need no wallet of their own and can pay by QR from an exchange app; there is no card payment. On BNB Chain and Base the money goes to the streamer's own wallet in the same transaction through a public smart contract.
+The overlays carry no ads and no watermark. Sign-up is free; each donation pays a 2% fee (5% on TRON and @CryptoBot), and an optional Oxygen Plus pass (4.99 USD for 30 days, no auto-renewal) adds 62 alert themes. Closed source, in English, Ukrainian and Russian.
+
 ## CrossChat
 
-[CrossChat](https://github.com/RandyNorthrup/crosschat-obs) ⭐ 2 | 🐛 1 | 🌐 Python | 📅 2026-11-12 is a free, open source (MIT) companion for OBS Studio when you stream to several platforms at once. It reads Twitch, YouTube, Kick, X, TikTok, Facebook, Instagram and Rumble chat into one window, lets you answer everyone with one message (or one person on their own platform), and moderates Twitch, YouTube, Kick and Rumble (and deletes Facebook comments).
+[CrossChat](https://github.com/RandyNorthrup/crosschat-obs) ⭐ 3 | 🐛 1 | 🌐 Python | 📅 2026-11-12 is a free, open source (MIT) companion for OBS Studio when you stream to several platforms at once. It reads Twitch, YouTube, Kick, X, TikTok, Facebook, Instagram and Rumble chat into one window, lets you answer everyone with one message (or one person on their own platform), and moderates Twitch, YouTube, Kick and Rumble (and deletes Facebook comments).
 Its chat, featured message, viewer counter and alert widgets are OBS Browser Sources with a theme editor. It runs on your own PC (Windows, macOS, Linux) with no account, server or telemetry.
 
 ## ControllerOverlay
@@ -196,11 +201,11 @@ Anything you need for a few dollars
 
 ## Corneta
 
-[Corneta](https://www.corneta.live) is a free, [open-source](https://github.com/pitroldev/corneta) ⭐ 3 | 🐛 7 | 🌐 TypeScript | 📅 2026-11-25 (MIT) Windows app that sends one OBS feed to Twitch, YouTube, Kick and custom RTMP destinations from your own PC. It combines streamer chat, optional local recording and stream reports with chat replay. Straight up mode passes video through without re-encoding; each destination uses your upload bandwidth. Built by Petro Cardoso (pitroldev) with AI assistance.
+[Corneta](https://www.corneta.live) is a free, [open-source](https://github.com/pitroldev/corneta) ⭐ 3 | 🐛 7 | 🌐 TypeScript | 📅 2026-12-01 (MIT) Windows app that sends one OBS feed to Twitch, YouTube, Kick and custom RTMP destinations from your own PC. It combines streamer chat, optional local recording and stream reports with chat replay. Straight up mode passes video through without re-encoding; each destination uses your upload bandwidth. Built by Petro Cardoso (pitroldev) with AI assistance.
 
 ## InstantClone
 
-[InstantClone](https://s1moscs.dev/instantclone) is a free, [open source](https://github.com/Soulhackzlol/InstantClone) ⭐ 32 | 🐛 0 | 🌐 Rust | 📅 2026-11-24 (GPL-3.0) stream delay for OBS on Windows and Linux. It runs on your own computer between OBS and Twitch, YouTube or Kick, so you can add, change or drop the delay while you are live, without ending the stream: add one to stop stream snipers during a match, then cut back to real time after it. It works with Twitch's Enhanced Broadcasting and can send one stream to several platforms at once.
+[InstantClone](https://s1moscs.dev/instantclone) is a free, [open source](https://github.com/Soulhackzlol/InstantClone) ⭐ 32 | 🐛 1 | 🌐 Rust | 📅 2026-12-01 (GPL-3.0) stream delay for OBS on Windows and Linux. It runs on your own computer between OBS and Twitch, YouTube or Kick, so you can add, change or drop the delay while you are live, without ending the stream: add one to stop stream snipers during a match, then cut back to real time after it. It works with Twitch's Enhanced Broadcasting and can send one stream to several platforms at once.
 
 ## Link
 
@@ -219,11 +224,11 @@ Built with AI assistance (Claude Code).
 ## Onion Board
 
 [Onion Board](https://onionalien.com/onionboard/) is a free soundboard for Windows 10/11. Sounds go straight through the mic you already use, with no virtual cable, so people in Discord or in a game's voice chat hear them, and the hotkeys work while you're in a fullscreen game. It also has an on-screen overlay, a live voice changer, text-to-speech, a separate output for OBS so the stream hears the sounds too, and screen triggers that play a sound when something appears on screen, like a "YOU DIED" banner.
-The [source is on GitHub](https://github.com/Onion-Alien/onion-board) ⭐ 35 | 🐛 1 | 🌐 Python | 📅 2026-11-29 under the GPL-3.0 license (open source). Built with AI assistance (Claude Code).
+The [source is on GitHub](https://github.com/Onion-Alien/onion-board) ⭐ 36 | 🐛 2 | 🌐 Python | 📅 2026-12-01 under the GPL-3.0 license (open source). Built with AI assistance (Claude Code).
 
 ## BubbleFacts
 
-[BubbleFacts](https://bubblefacts.frolic.org) is a free, [open source](https://github.com/frolicchris/bubblefacts) ⭐ 2 | 🐛 13 | 🌐 TypeScript | 📅 2026-11-28 desktop app for musicians and DJs who stream.
+[BubbleFacts](https://bubblefacts.frolic.org) is a free, [open source](https://github.com/frolicchris/bubblefacts) ⭐ 2 | 🐛 14 | 🌐 TypeScript | 📅 2026-11-30 desktop app for musicians and DJs who stream.
 It follows the song you're playing through StreamerSongList, StreamElements, Nightbot's desktop app, Streamling, or any app that writes a now playing file, and pops up short fact bubbles about it in OBS, written on your own computer from Wikipedia, Wikidata and MusicBrainz, plus any facts you add yourself.
 For Mac, Windows and Linux. Built with AI assistance (Claude Code).
 
@@ -239,7 +244,7 @@ For Mac, Windows and Linux. Built with AI assistance (Claude Code).
 
 ![](betterttv.png)
 
-[BetterTTV](https://betterttv.com/emotes/top) is an [open source web browser extension](https://github.com/night/BetterTTV) ⭐ 1,300 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-29
+[BetterTTV](https://betterttv.com/emotes/top) is an [open source web browser extension](https://github.com/night/BetterTTV) ⭐ 1,301 | 🐛 3 | 🌐 JavaScript | 📅 2026-11-29
 that adds extra features to Twitch stream chats like animated emotes and more, is very popular on streams,
 if you dont understand why a lot of people on your chat types `monkaS` is probably that you need this browser extension,
 you can also add you own customized animated emotes for your chat, also supports not-animated emotes, its free $0 cost.
@@ -256,11 +261,11 @@ you can also add you own customized animated emotes for your chat, also supports
 
 ## Clips Kitty
 
-[Clips Kitty](https://colingpt9.github.io/clips-studio/) is a free, [open source](https://github.com/ColinGPT9/clips-studio) ⭐ 762 | 🐛 112 | 🌐 Python | 📅 2026-11-29 Windows app that turns a Twitch, YouTube or Kick VOD into ready-to-post vertical clips without uploading the footage anywhere. Paste a link and it transcribes the stream on your own machine, picks the moments worth cutting, crops them to 9:16 with whoever is speaking kept centred, and burns in word-synced captions you can edit before exporting. The AI runs on your own GPU rather than a cloud service, so there is no per-clip charge, no subscription and no watermark.
+[Clips Kitty](https://colingpt9.github.io/clips-studio/) is a free, [open source](https://github.com/ColinGPT9/clips-studio) ⭐ 779 | 🐛 112 | 🌐 Python | 📅 2026-11-30 Windows app that turns a Twitch, YouTube or Kick VOD into ready-to-post vertical clips without uploading the footage anywhere. Paste a link and it transcribes the stream on your own machine, picks the moments worth cutting, crops them to 9:16 with whoever is speaking kept centred, and burns in word-synced captions you can edit before exporting. The AI runs on your own GPU rather than a cloud service, so there is no per-clip charge, no subscription and no watermark.
 
 ## Deckboy
 
-[Deckboy](https://utopian-academy.github.io/Deckboy/) is a free, [open source](https://github.com/Utopian-Academy/Deckboy) ⭐ 70 | 🐛 0 | 🌐 C++ | 📅 2026-11-29 cue deck for Windows, macOS and Linux: a list of clips, stills, slides, web pages and live sources that you take to air one at a time with fades, loops and a last frame that holds instead of showing your desktop. It streams to RTMP or SRT and records at the same time, can take a window on your machine as a cue (a game, a chat, a timer) at its own resolution, and runs from a Stream Deck, Bitfocus Companion, OSC or MIDI. No account, no subscription, no watermark.
+[Deckboy](https://utopian-academy.github.io/Deckboy/) is a free, [open source](https://github.com/Utopian-Academy/Deckboy) ⭐ 72 | 🐛 0 | 🌐 C++ | 📅 2026-12-01 cue deck for Windows, macOS and Linux: a list of clips, stills, slides, web pages and live sources that you take to air one at a time with fades, loops and a last frame that holds instead of showing your desktop. It streams to RTMP or SRT and records at the same time, can take a window on your machine as a cue (a game, a chat, a timer) at its own resolution, and runs from a Stream Deck, Bitfocus Companion, OSC or MIDI. No account, no subscription, no watermark.
 
 [![](https://utopian-academy.github.io/Deckboy/images/hero.png)](https://utopian-academy.github.io/Deckboy/)
 
@@ -329,17 +334,17 @@ If you dont have Designs for *"Will be back soon"* kind of screens, just leaving
 
 ## Flameshot
 
-[Flameshot](https://github.com/lupoDharkael/flameshot) ⭐ 31,760 | 🐛 761 | 🌐 C++ | 📅 2026-11-23 is an open source crossplatform Qt5 Screenshot app with tools and nice UI, it has a TryIcon and a window widget,
+[Flameshot](https://github.com/lupoDharkael/flameshot) ⭐ 31,775 | 🐛 759 | 🌐 C++ | 📅 2026-11-30 is an open source crossplatform Qt5 Screenshot app with tools and nice UI, it has a TryIcon and a window widget,
 very nice if you need to take screenshots for your stream.
 
-[![](https://raw.githubusercontent.com/lupoDharkael/flameshot/master/img/preview/animatedUsage.gif)](https://github.com/lupoDharkael/flameshot#--------------------------------flameshot---- "Cool screenshots") ⭐ 31,760 | 🐛 761 | 🌐 C++ | 📅 2026-11-23
+[![](https://raw.githubusercontent.com/lupoDharkael/flameshot/master/img/preview/animatedUsage.gif)](https://github.com/lupoDharkael/flameshot#--------------------------------flameshot---- "Cool screenshots") ⭐ 31,775 | 🐛 759 | 🌐 C++ | 📅 2026-11-30
 
 ## Cool Retro Term
 
-[Cool Retro Term](https://github.com/Swordfish90/cool-retro-term#cool-retro-term) ⭐ 26,602 | 🐛 579 | 🌐 QML | 📅 2026-05-31 is a is an open source crossplatform Qt5/QML Terminal app,
+[Cool Retro Term](https://github.com/Swordfish90/cool-retro-term#cool-retro-term) ⭐ 26,603 | 🐛 579 | 🌐 QML | 📅 2026-05-31 is a is an open source crossplatform Qt5/QML Terminal app,
 with configurable effects, you can disable any or all effects too, copy\&paste works, for the rest is a normal terminal app but looks fancy.
 
-[![](https://user-images.githubusercontent.com/121322/32070717-16708784-ba42-11e7-8572-a8fcc10d7f7d.gif) ![](https://user-images.githubusercontent.com/121322/32070716-16567e5c-ba42-11e7-9e64-ba96dfe9b64d.gif)](https://github.com/Swordfish90/cool-retro-term#cool-retro-term) ⭐ 26,602 | 🐛 579 | 🌐 QML | 📅 2026-05-31
+[![](https://user-images.githubusercontent.com/121322/32070717-16708784-ba42-11e7-8572-a8fcc10d7f7d.gif) ![](https://user-images.githubusercontent.com/121322/32070716-16567e5c-ba42-11e7-9e64-ba96dfe9b64d.gif)](https://github.com/Swordfish90/cool-retro-term#cool-retro-term) ⭐ 26,603 | 🐛 579 | 🌐 QML | 📅 2026-05-31
 
 ## SWCursor
 
@@ -362,7 +367,7 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 ## Crossfade
 
-[Crossfade](https://gleem.gg/crossfade) is a free, [open source](https://github.com/gleem-gg/crossfade) ⭐ 8 | 🐛 12 | 🌐 Rust | 📅 2026-11-11 (Apache-2.0) virtual audio mixer for streamers on Linux, built on PipeWire. Every channel gets its own Monitor and Stream fader, so what you hear and what your viewers hear are separate mixes, with virtual microphones for OBS and Discord. An optional VOD mix feeds a second OBS audio track, so music can play live but stay out of the recording. It also hosts LV2 and VST effects per channel and works with MIDI controllers, without needing any specific hardware.
+[Crossfade](https://gleem.gg/crossfade) is a free, [open source](https://github.com/gleem-gg/crossfade) ⭐ 8 | 🐛 13 | 🌐 Rust | 📅 2026-11-11 (Apache-2.0) virtual audio mixer for streamers on Linux, built on PipeWire. Every channel gets its own Monitor and Stream fader, so what you hear and what your viewers hear are separate mixes, with virtual microphones for OBS and Discord. An optional VOD mix feeds a second OBS audio track, so music can play live but stay out of the recording. It also hosts LV2 and VST effects per channel and works with MIDI controllers, without needing any specific hardware.
 
 ## Annotator
 
@@ -382,7 +387,7 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 ## Mic Control
 
-[Mic Control](https://miccontrol.app/en/dji-mic-3-obs/?ref=awesome-streaming-tools) is a free, [open source](https://github.com/qubik89/DJIMic3) ⭐ 9 | 🐛 0 | 🌐 Rust | 📅 2026-11-26 (The Unlicense) desktop app that controls DJI Mic 3 and Mic Mini wireless mic receivers over USB, so you can watch each mic's level, mute it, start its internal recording and change gain, noise cancelling and other settings from the same computer that runs OBS, without a phone or the DJI Mimo app. The audio keeps going through the receiver's normal USB audio interface; the app only changes settings and has no network access. Tested on macOS (Apple silicon) with a DJI Mic 3; Windows and Linux builds are previews not yet tested with a receiver. Unofficial, not affiliated with DJI.
+[Mic Control](https://miccontrol.app/en/dji-mic-3-obs/?ref=awesome-streaming-tools) is a free, [open source](https://github.com/qubik89/DJIMic3) ⭐ 15 | 🐛 0 | 🌐 Rust | 📅 2026-11-30 (The Unlicense) desktop app that controls DJI Mic 3 and Mic Mini wireless mic receivers over USB, so you can watch each mic's level, mute it, start its internal recording and change gain, noise cancelling and other settings from the same computer that runs OBS, without a phone or the DJI Mimo app. The audio keeps going through the receiver's normal USB audio interface; the app only changes settings and has no network access. Tested on macOS (Apple silicon) with a DJI Mic 3; Windows and Linux builds are previews not yet tested with a receiver. Unofficial, not affiliated with DJI.
 
 [![](https://raw.githubusercontent.com/qubik89/DJIMic3/main/docs/screenshots/main-dark.png)](https://miccontrol.app/en/dji-mic-3-obs/?ref=awesome-streaming-tools)
 
@@ -396,6 +401,10 @@ If you livestream digital Art, you can colab with other streamers or viewers.
 
 [Twire](https://f-droid.org/en/packages/com.perflyst.twire) is an open source Android Twitch Client app for Mobile,
 is a lot more lightweigth than the official app and the features are almost the same, copy\&paste works, emoji and unicode works too.
+
+## LOLS IRL
+
+[LOLS IRL](https://irl.lols.gg) is a free Android app for IRL streaming to Twitch, Kick or any SRT or RTMP server. It can bond Wi-Fi and cellular into one stream with srtla, so the stream keeps going if one network drops, through free relays or your own BELABOX compatible receiver. It also has scenes and chat overlays, front and rear cameras at once, and several destinations with a local recording while live. No account with us, no watermark, no paid tier. On [Google Play](https://play.google.com/store/apps/details?id=gg.lols.irl).
 
 # Web Based Tools
 
@@ -706,6 +715,11 @@ The service is NOT Free, you must pay, prices may vary.
 [StreamTranslate](https://streamtranslate.live) -
 Real-time translated subtitles for Twitch, YouTube, Kick, and TikTok streams in 49 languages through an OBS browser source.
 
+## DubMochi
+
+[DubMochi](https://dubmochi.com/) is a browser-based live captioning and translation overlay for OBS Studio. It turns your microphone into real-time original and translated captions inside an OBS Browser Source, with no local plugin to install.
+It supports 16 languages, multilingual speech recognition (for example Japanese and English on the same stream), bilingual layouts, transparent themes, and a custom glossary of up to 50 terms. There is a 30-minute free live trial with no credit card, plus an unlimited free Demo mode for layout testing; paid packs and monthly plans are available after that.
+
 ## NoSub
 
 [NoSub](https://nosubapp.com) is a free web player for Twitch and Kick VODs, including sub-only replays the platforms still serve, with the original chat replayed in sync and searchable.
@@ -834,6 +848,16 @@ Free, with no sign-up and no ads (the end screen links to our iPhone app); the s
 
 [TwirlPick](https://twirlpick.com/) is a free spin wheel and set of random pickers that run in the browser. Press Embed under a wheel to get its address, add it as an OBS Browser Source, and put `?bg=none` before the `#` for a transparent background.
 For giveaways, the giveaway and comment pickers draw from a future round of the public drand randomness beacon, so viewers can recheck the winner from a proof link. It does not read chat; you paste the entries or spin it yourself. No account and no watermark. (Disclosure: I publish this tool.)
+
+## CommuDeck
+
+[CommuDeck](https://commudeck.com) is a web app where a streamer builds a trading card game for their community. Cards are made by hand or imported from Twitch emotes, chat members, clips and highlights, from the images, videos and sounds of a Discord server, or from Wikipedia, Deezer or YouTube, and packs drop with Channel Points, subs, gifted subs, Bits, Hype Trains and raids. Each opening plays on stream through one OBS Browser Source; on the game's site, viewers keep an album, trade duplicates, climb the channel's leaderboard and duel each other (duels are in beta). Twitch comes first, and Kick, YouTube and Discord events can open packs too. Available in 13 languages, including English, French and Spanish.
+Viewers play for free and nothing in the game is sold to them. The Free plan holds up to 200 cards and shows a small "with CommuDeck" credit on the overlay; the Booster plan (€3.99/month) removes the card limit, and a one-time €50 Founder spot gives one year of the full plan without the credit. (Disclosure: I work on CommuDeck.)
+
+## Audio Visualizer Online
+
+[Audio Visualizer Online](https://audiovisualizeronline.com/) is a free, 100% client-side browser audio visualizer powered by Web Audio API and WebCodecs. It includes a [Live Audio Visualizer](https://audiovisualizeronline.com/live-audio-visualizer) for real-time microphone/audio-reactive visuals as well as 14 additional modes (spectrum bars, radial rings, circular waveform, Spotify Canvas loops, lyric videos, and sound wave art) with local MP4, WebM, PNG, and SVG export.
+All audio decoding and video rendering run locally in the browser with zero server uploads, no sign-up, and no watermarks. (Disclosure: I am the creator of Audio Visualizer Online.)
 
 # Twitch Extensions
 
@@ -1675,4 +1699,4 @@ $juancarlospaco
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
